@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "kind": "main_original_confirmation",
+  "methods": [
+    "A",
+    "B75",
+    "B50",
+    "E"
+  ],
+  "source_root": "C:\\Users\\labstu01\\Documents\\yutaroNagayama\\Safe-RL_20260915\\results\\main_additional_20261120",
+  "source_suite_digest": "93695edbad4932ddd2158dc6932842c9ad770f93d298e32820110070685041bf",
+  "source_parent_digest": "5a9ecd84cb20802368e7ec96decb34e0e6ed7ca99aeea0c5a54af385a319a495",
+  "source_sha256": "ed39050c8622fb2e7a52841c90eb17e402f411bd1d1bb6fdc6d6719d0aa62855",
+  "runner_sha256": "488e368a94c261dba528ecbd532862392eaea9e3e2c257c60185edc93152be15",
+  "training_target": 30000,
+  "training_seeds": [
+    0,
+    1,
+    2
+  ],
+  "bank_spec": {
+    "per_n": 100,
+    "counts": [
+      2,
+      4,
+      8,
+      16
+    ]
+  },
+  "original_bank_sha256": "e5b8233dcbd67102cd8fa3ccdb6d2e634de027b7db879942a93bdf1aeeb612f7",
+  "bank_digest": "dd34041cafb2ceb0c69805e3d091ae7060072104f6a698dfaa7aa4b648866920",
+  "max_steps": 1792,
+  "scenarios": 400,
+  "analysis_plan": {
+    "comparison_methods": [
+      "A",
+      "B75",
+      "B50",
+      "E"
+    ],
+    "policy_execution_mode": "mean",
+    "aggregation": "Report each N and equal-N means; pair geometry and cluster training seeds; E once per geometry",
+    "metrics": [
+      "initial-CPA-stratified closest distance",
+      "below 10/20/30m pair rates",
+      "pure HOCBF correction time/intensity/discounted and undiscounted cost",
+      "QP infeasibility/fallback",
+      "arrival time/path length/timeouts",
+      "communication"
+    ],
+    "cpa_strata_m": [
+      10,
+      30,
+      75
+    ],
+    "close_distance_thresholds_m": [
+      10,
+      20,
+      30
+    ],
+    "note": "Frozen confirmation of existing checkpoints. Keep low-CPA route-extension stress results separate."
+  }
+}

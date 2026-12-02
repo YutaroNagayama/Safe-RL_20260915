@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "version": "main_v1.1",
+  "parent_version": "main_v1.0",
+  "kind": "A_fixed_lambda_navigation_refinement",
+  "source_root": "C:\\Users\\labstu01\\Documents\\yutaroNagayama\\Safe-RL_20260915\\results\\main_additional_20261120",
+  "source_sha256": "ed39050c8622fb2e7a52841c90eb17e402f411bd1d1bb6fdc6d6719d0aa62855",
+  "source_suite_digest": "93695edbad4932ddd2158dc6932842c9ad770f93d298e32820110070685041bf",
+  "source_parent_digest": "5a9ecd84cb20802368e7ec96decb34e0e6ed7ca99aeea0c5a54af385a319a495",
+  "runner_sha256": "9492fe727f57a4292b7969b3cf5e81f4228aadb8016c9d346beffb4dccedaacf",
+  "training_target": 30000,
+  "training_seeds": [
+    0,
+    1,
+    2
+  ],
+  "parent_models": {
+    "0": {
+      "path": "C:\\Users\\labstu01\\Documents\\yutaroNagayama\\Safe-RL_20260915\\results\\main_four_faces_free_30m\\training\\A\\seed_000\\model_30000.pt",
+      "sha256": "6a9d9f11c8d20db41ee78507b59fc509aaf7433493d56646c462770cf018e574"
+    },
+    "1": {
+      "path": "C:\\Users\\labstu01\\Documents\\yutaroNagayama\\Safe-RL_20260915\\results\\main_four_faces_free_30m\\training\\A\\seed_001\\model_30000.pt",
+      "sha256": "09834e50499a493232f6264bb1f1c8fd6a731a293d9e234ba7a3a89bf7c6fcbf"
+    },
+    "2": {
+      "path": "C:\\Users\\labstu01\\Documents\\yutaroNagayama\\Safe-RL_20260915\\results\\main_four_faces_free_30m\\training\\A\\seed_002\\model_30000.pt",
+      "sha256": "1e929cdc361413039305d0e7e1d7a96ce57043cb7f48b93251df47d94f32d7be"
+    }
+  },
+  "bank_spec": {
+    "critic_updates": 500,
+    "train_single": 8,
+    "train_benign_per_n": 8,
+    "dev_per_n": 25,
+    "test_per_n": 25,
+    "benign_counts": [
+      2,
+      4
+    ],
+    "replay_capacity": 4000,
+    "bank_seed": 2026112711
+  },
+  "max_steps": 1792,
+  "replay_strategy": "recollect_frozen_v1.0_not_exact_parent_replay_resume",
+  "update_cycle": [
+    "single",
+    "benign",
+    "risk",
+    "risk"
+  ],
+  "constraint_mu": "all_original_training_initial_states_equal_N",
+  "smoothing": "future_work_no_control_or_reward_change",
+  "bank_digests": {
+    "train_risk": "09f7d178847b4633836dd726f454796dfee1d12b73f9822fdbd6db096e313c5c",
+    "train_single": "8708d5188c88e96179362be22e8c8e8731ae0604ed21a6e87f06b9a61719259a",
+    "train_benign": "72595656cc06b09c1fa29918684cbec1cd1fabde9cfabb53809718e13c2485f7",
+    "development": "039b98efb1d99f5b8a9be381f0c1c1e3d26a3fd885f605d6bd727ba6d6da2d94",
+    "confirmation": "d04c47842b7b486d5d642733ef28c7f84363036f3cd00f99cc5a8fcdb7d4b70d"
+  }
+}
